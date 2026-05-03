@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Football Pro Site</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:#0b1220;
+    color:white;
+}
+
+/* HEADER */
+.header{
+    background:url('https://images.unsplash.com/photo-1508098682722-e99c43a406b2') center/cover;
+    height:300px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:45px;
+    font-weight:bold;
+    text-shadow:2px 2px 10px black;
+}
+
+/* NAV */
+.nav{
+    background:#111;
+    display:flex;
+    justify-content:center;
+    padding:12px;
+}
+.nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+.nav a:hover{
+    color:#00ff99;
+}
+
+/* CONTENT */
+.container{
+    display:grid;
+    grid-template-columns:3fr 1fr;
+    gap:20px;
+    padding:20px;
+}
+
+.card{
+    background:#182433;
+    padding:15px;
+    border-radius:12px;
+    margin-bottom:15px;
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+/* SIDEBAR */
+.sidebar{
+    background:#111a2b;
+    padding:15px;
+    border-radius:12px;
+}
+
+.footer{
+    text-align:center;
+    padding:15px;
+    background:#111;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+    FOOTBALL NEWS PRO ⚽
+</div>
+
+<div class="nav">
+    <a href="#">Trang chủ</a>
+    <a href="#">Tin nóng</a>
+    <a href="#">Cầu thủ</a>
+    <a href="#">BXH</a>
+</div>
+
+<div class="container">
+
+<!-- LEFT -->
+<div>
+
+    <div class="card">
+        <h2>🔥 Tin nóng</h2>
+        <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20">
+        <p>Trận cầu siêu kinh điển kết thúc với tỷ số nghẹt thở.</p>
+    </div>
+
+    <div class="card">
+        <h2>⚽ Champions League</h2>
+        <img src="https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a">
+        <p>Các đội bóng lớn đang cạnh tranh quyết liệt cho chức vô địch.</p>
+    </div>
+
+</div>
+
+<!-- RIGHT -->
+<div class="sidebar">
+    <h3>🔥 Tin nhanh</h3>
+    <p>• Messi ghi bàn</p>
+    <p>• Haaland lập hattrick</p>
+    <p>• Real thắng Barca</p>
+
+    <hr>
+
+    <h3>📅 Lịch đấu</h3>
+    <p>Man City vs Arsenal</p>
+    <p>Real vs Bayern</p>
+</div>
+
+</div>
+
+<div class="footer">
+    © 2026 Football Site
+</div>
+
+</body>
+</html>
